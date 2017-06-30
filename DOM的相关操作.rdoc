@@ -1,4 +1,4 @@
-一、编程
+= 一、编程
 创建对象：
 构造函数，不需要return值；
 原型继承
@@ -10,7 +10,7 @@ Student.call(this, props);
 class继承
 类似于java中的extends继承类；
 用super继承父的构造函数；
-二、浏览器
+= 二、浏览器
 目前常用的浏览器ie6-11、chrome、Firefox、Safari、Opera；
 基于webkit的内核；
 a、windows
@@ -55,5 +55,4 @@ for (var i = 0; i < ul.children.length; i++) {
         ul.removeChild(ul.children[i]);
     }
 }
-f、操作表单
 
