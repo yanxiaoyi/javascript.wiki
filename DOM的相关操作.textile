@@ -56,5 +56,41 @@ for (var i = 0; i < ul.children.length; i++) {
         ul.removeChild(ul.children[i]);
     }
 }
+f、操作表单
+常见类型：
+文本框:<input type="text">
+口令框:<input type="password">
+单选框:<input type="radio">
+复选框:<input type="checkbox">
+下拉框:<select>
+隐藏文本:<input type="hidden">
+html5新增的其他常用的，都是input标签；
+提交表单方式：
+a、<form>元素的submit()方法 
+        b、button的click()事件；
+注意点：在检查和修改input时，要利用<input type="hidden">来传递数据；
+var usernameReg=/^[0-9a-zA-Z]{3,10}$/;
+var passwordReg=/\w{6,20}/;
+var input_username = document.getElementById('username');
+var input_password=document.getElementById('password');
+var input_password2=document.getElementById('password-2');
+ if(!usernameReg.test(input_username.value)){
+        alert('用户名必须是3-10位英文字母或数字，不能为空');
+        return false;
+    }
+ if(!passwordReg.test(input_password.value)){
+        alert('密码必须是6-20位英文字母或数字，不能为空');
+        return false;
+    }
+ if(input_password.value != input_password2.value){
+        alert('两次口令不一致，请重新输入');
+        return false;
+    }
+    return true;
+
+}
+
+***
+
 
 
